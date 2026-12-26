@@ -1,16 +1,63 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**owaissseeee/owaissseeee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Owaise Mohammad Irfan
 
-Here are some ideas to get you started:
+Computer Science (Data Science) student building games, native ports, and minimal web/mobile apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Repositories](https://github.com/owaissseeee?tab=repositories) · [Codeforces](https://codeforces.com/profile/owaissseeee) · [itch.io](https://owaissseeee.itch.io/) · [Email](mailto:owaisesao@gmail.com)
+
+<br />
+
+<img width="630" height="275" alt="image" src="https://github.com/user-attachments/assets/3a22c65b-1743-479f-ba4b-1d36174f9411" />
+
+
+</div>
+
+## A bit about me
+
+Most of my projects start with curiosity about how something works under the hood whether that's tuning procedural recoil and hitstop in a game engine, tearing apart a legacy PS2 binary, or shipping a clean utility in a few hours.
+
+I work mostly with C#, C++, Python, and Dart. Lately, that has meant building game mechanics in Unity 6, experimenting with static recompilation and Vulkan for native Android ports, and putting together full-stack web and Flutter apps. Alongside projects, I spend time sharpening my fundamentals with Data Structures & Algorithms and competitive programming on Codeforces.
+
+When I'm away from projects, I'm usually tweaking Linux setups, studying game feel in classic action titles, or prototyping small tools and interfaces with minimal, retro-inspired layouts.
+
+## What I'm working on
+
+- **[godhand-android-port](https://github.com/owaissseeee/godhand-android-port)** — An unofficial native ARM64 Android port of *God Hand* using static recompilation, C++20, Vulkan rendering, and custom PS2-styled touch controls.
+- **[NearCraft](https://github.com/owaissseeee/NearCraft)** — A full-stack web application built around dark-mode minimalism and smooth motion design.
+- **DSA & Competitive Programming** — Learning core data structures and algorithms and solving problems regularly to build stronger algorithmic intuition.
+- **Unity 6 Mechanics & RL Experiments** — Prototyping active ragdoll IK, grappling hooks, and reinforcement learning agents in Python and Unity C#.
+
+## A few things I've built
+
+| Project | What it does |
+| --- | --- |
+| [godhand-android-port](https://github.com/owaissseeee/godhand-android-port) | Native ARM64 Android port of *God Hand* powered by C++20 and Vulkan. |
+| [NearCraft](https://github.com/owaissseeee/NearCraft) | Full-stack web app with dark-mode minimal aesthetics and motion UI. |
+| [TRIANGUN](https://github.com/owaissseeee/TRIANGUN) | Top-down 2D geometric bullet-hell survival game built in Unity 6 in under 5 hours. |
+| Toy Pop Tic-Tac-Toe | Local 2-player Flutter game with elastic tap animations, custom confetti, and lifecycle-aware audio. |
+| Dodge That Vibe | Foundational gameplay mechanics, UI/UX, and Unity engine architecture (contract work). |
+
+There are also hackathon prototypes, DSA solutions, and half-finished mechanics tests. The [full repository list](https://github.com/owaissseeee?tab=repositories) is the more honest picture of what I spend time on.
+
+## Tools I use
+
+![Unity](https://img.shields.io/badge/Unity-18181B?style=flat-square&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-18181B?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-18181B?style=flat-square&logo=vulkan&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
+
+<br />
+
+<div align="center">
+
+[GitHub](https://github.com/owaissseeee) · [Codeforces](https://codeforces.com/profile/owaissseeee) · [itch.io](https://codeforces.com/profile/owaissseeee)
+
+</div>
