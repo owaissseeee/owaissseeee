@@ -41,17 +41,18 @@ There are also hackathon prototypes, DSA solutions, and half-finished mechanics 
 
 ## Tools I use
 
-![Unity](https://img.shields.io/badge/Unity-18181B?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-18181B?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-18181B?style=flat-square&logo=vulkan&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
+
+![Unity](https://img.shields.io/badge/Unity-111622?style=for-the-badge&logo=unity&logoColor=FFFFFF)
+![C++](https://img.shields.io/badge/C%2B%2B-111622?style=for-the-badge&logo=cplusplus&logoColor=0086D4)
+![C#](https://img.shields.io/badge/C%23-111622?style=for-the-badge&logo=dotnet&logoColor=A855F7)
+![C](https://img.shields.io/badge/C-111622?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![Python](https://img.shields.io/badge/Python-111622?style=for-the-badge&logo=python&logoColor=3776AB)
+![Dart](https://img.shields.io/badge/Dart-111622?style=for-the-badge&logo=dart&logoColor=29B6F6)
+![Flutter](https://img.shields.io/badge/Flutter-111622?style=for-the-badge&logo=flutter&logoColor=45D1FD)
+![Vulkan](https://img.shields.io/badge/Vulkan-111622?style=for-the-badge&logo=vulkan&logoColor=EF4444)
+![JavaScript](https://img.shields.io/badge/JavaScript-111622?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Linux](https://img.shields.io/badge/Linux-111622?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-111622?style=for-the-badge&logo=git&logoColor=F05032)
 
 <br />
 
