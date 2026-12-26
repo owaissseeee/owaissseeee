@@ -8,8 +8,7 @@ Computer Science (Data Science) student building games, native ports, and minima
 
 <br />
 
-<img width="630" height="275" alt="image" src="https://github.com/user-attachments/assets/3a22c65b-1743-479f-ba4b-1d36174f9411" />
-
+<img width="630" height="275" alt="image" src="https://github.com/user-attachments/assets/2621e57c-13aa-41f2-97ad-39a57b852600" />
 
 </div>
 
